@@ -51,6 +51,13 @@ public final class Constants
     public static final int[] CORAL_IDS = {};
   }
 
+  public static class ShooterConstants {
+    public static final int SHOOTER_MOTORID = 14;
+
+    public static final int SHOOTER_SPEED_HIGH = 2;
+    public static final int SHOOTER_REVERSE_SPEED = 4;
+  }
+
   public static class OperatorConstants
   {
 
@@ -80,10 +87,7 @@ public final class Constants
     public static final int BUTTON_8 = 8;
     public static final int BUTTON_9 = 9;
     public static final int BUTTON_10 = 10;
-    
-    
   }
-
 
   public static final class VisionConstants {
 
